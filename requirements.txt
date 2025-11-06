@@ -1,0 +1,5 @@
+Flask>=2.0
+SQLAlchemy>=1.4
+pytest>=7.0
+# Optional DB driver for IBM DB2 if you want to try a real DB2 connection:
+# ibm-db-sa
